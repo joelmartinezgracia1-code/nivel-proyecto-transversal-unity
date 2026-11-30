@@ -1,0 +1,576 @@
+fileFormatVersion: 2
+guid: 06a98671234c9954aa6adbaa1dc2b832
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Montanya
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 252
+        width: 828
+        height: 626
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d53c0d30cf9e9e49ba08048cddf4d7f
+      internalID: 967585225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 107
+        width: 828
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d2f0ce14a40704686bb0f91b82bc51
+      internalID: -1045923841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 34
+        width: 828
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268ec5e8831b4a845ae15a4cd7c5a2d5
+      internalID: 201337998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_3
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 2
+        width: 119
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba300492c6c440848945eda14ed653df
+      internalID: 1335300631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_4
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1
+        width: 84
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe11582bd529aa4fac6dd8803e3dbf0
+      internalID: -510416635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_5
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b955d0eb5bbef9946ae7ea59d4fcb058
+      internalID: -1820689351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_6
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e9faccf0ff89d34a8e5d9b1a80831c5
+      internalID: -225101919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_7
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3dedcd090e3a41439f8a13c81e2ed4f
+      internalID: -1981651467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_8
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72af47d285c09a241b08d4678c7bcfaf
+      internalID: 627858102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_9
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154107f6dfabead4cbb76eddb9da4980
+      internalID: -82805961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_10
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b3f01e09ccc7074dba1239fb0f77a3a
+      internalID: -999155537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_11
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 6
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c4428d425329a42bb6dd3d79848e21
+      internalID: 219392062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_12
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287bf387c98cd614e800c0fa082c55d1
+      internalID: -1621616576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_13
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c631640bc330ddd4bbaf8ce24d6b8fcd
+      internalID: 1791247851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_14
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759c6ff206c5eb849821901e2508977e
+      internalID: 237635868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_15
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd4b36b24013cf48b07469975fbe1f8
+      internalID: -440581730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_16
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60110da2ba7196b4ea4b69bc83c5faaa
+      internalID: -410796549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_17
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001e22166c4f93a48a5dfc025831e38f
+      internalID: 804903403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_18
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44118d3fe2ed008408cb94680d1e793a
+      internalID: -1295716550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_19
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf0f9b38ca81af4c8edae7fd11a4948
+      internalID: 1006606178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_20
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b1743442df07a48983fb8a45ccb69b
+      internalID: 1422082673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 9d537cff8eb463f47bb68fc2189ed71d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Montanya: 967585225
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_1: -1045923841
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_10: -999155537
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_11: 219392062
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_12: -1621616576
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_13: 1791247851
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_14: 237635868
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_15: -440581730
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_16: -410796549
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_17: 804903403
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_18: -1295716550
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_19: 1006606178
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_2: 201337998
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_20: 1422082673
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_3: 1335300631
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_4: -510416635
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_5: -1820689351
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_6: -225101919
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_7: -1981651467
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_8: 627858102
+      PC _ Computer - Planet Centauri - Backgrounds & Tiles - Mountain_9: -82805961
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

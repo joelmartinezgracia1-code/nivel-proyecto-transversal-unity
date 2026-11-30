@@ -1,0 +1,6076 @@
+fileFormatVersion: 2
+guid: e2bfb72560ef60043aa5a2a21878edcc
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arbol Verde
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ec319bce07e5a4b8fdc1581a358232
+      internalID: 887399753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e930b548e24c46d45a9cfab69f2442a9
+      internalID: -1096499792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d58a8db516e23c64f8ec9095b5027dc0
+      internalID: -1124317360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_3
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454e6114d2fbc5c4f9c88a4d108e4b74
+      internalID: -359065149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_4
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e578b0f0077d3414080da41919459337
+      internalID: -981594313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_5
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1196
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1323a447b19ca3a45adde86a8140adc8
+      internalID: 1553022487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_6
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1196
+        width: 45
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d4ddef69d0bad409c4dea440aa337b
+      internalID: -1709748580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1153
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1290a9d248f1ce14dbb8940b820daa36
+      internalID: -1594308960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1162
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f930f28d43cc77d42a1bdf8e5c077269
+      internalID: 6590656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_9
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1162
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f56d530546127641ac5079a5773cb2c
+      internalID: 587992079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_10
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1152
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bec179bb547ac2644b9e286477aaa0bd
+      internalID: -978383895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1152
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb166cd6062ac64ab824b14628c86fe
+      internalID: 1155070935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_12
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1153
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a61513cd7432d3142857b40a8a2be6b2
+      internalID: 1477991599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_13
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1162
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f24da06fce26f0c4181e60093c5432a2
+      internalID: -1811133159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_14
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1162
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8794d6c7a2e1a5b4eac34ad20eebed7d
+      internalID: -1350350028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_15
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1152
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4b5792d7f91c046a8d2747629c7404
+      internalID: -295466459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_16
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1152
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3773b7b57d074c641a011fb71f9d0aaa
+      internalID: -986185764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_17
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1153
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554a0ccd26a40a647a8997983bc2b98f
+      internalID: -95271741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_18
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1162
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d3661dd3777e84bba0c09a663e97ef
+      internalID: 570943096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_19
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1162
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d677e24aa6ec149a9bee7297df190f
+      internalID: -1006016224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_20
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1152
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ef3369e0eca4640a00918d8a8d81fc
+      internalID: 717600397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_21
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1152
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6321adbd4fdd964e9e1596e052b5dce
+      internalID: -959101481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_22
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1153
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8bf846f49831243a655bf1bf36c02d
+      internalID: 1719422799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1152
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd022d4c47087e4a84d277e261a0f99
+      internalID: -1599535307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1153
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e4077f2a789d094899286faabb9bc71
+      internalID: 1848397613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_25
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1153
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f26e06a4271f749b72895db8822508
+      internalID: 325407478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_26
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1153
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f6b6dee53f9fa4ebe0fd5ea9581553
+      internalID: 1818017286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_27
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1140
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 828bc24bccb3ade4596dcd623e525ec3
+      internalID: -382514802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_28
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1137
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d78b910edd33504b8bdc61a04aaaab0
+      internalID: -83424846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_29
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1140
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e60ce42b802aa5e4e96030d9d4386456
+      internalID: 2026523125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_30
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1140
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fee4983c9f247e43bfa586c9c2cc8df
+      internalID: -1704461700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_31
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1137
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34e6326509304ec44ad610fd4f9a363d
+      internalID: 2041099799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_32
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1140
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1816d46a8fda42b4d97f8bd5280b19ea
+      internalID: 1178872830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1140
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d98a44af3a8c734788fc64e7c3faebd
+      internalID: 146973093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_34
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1137
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1422548a11a54964580180172a3c0110
+      internalID: -1004713801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_35
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1140
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4842ea9b8a8d89045a348f28eb0a28ec
+      internalID: -593258741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_36
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1139
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f98c45d13581041aec6d04963a7d7c
+      internalID: 1899359770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_37
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 1137
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc2ae49c326ab294d8c93a956beba957
+      internalID: 9780661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_38
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1140
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ddb3f5c6b1a54d4db917c022daa3b55
+      internalID: 2037796899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6960493f669a56d42af4e0783f2d13f9
+      internalID: 1935005441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_40
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1120
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed654cee1be98d84b94faf0c96a7bb03
+      internalID: 945900601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_41
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1120
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5c314311570e94f9734badf4289c60
+      internalID: -1227646668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_42
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1121
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f45a481b175b1943ac5ad49c89fee5b
+      internalID: -578188325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c79a9f9af608074999593e397f89e55
+      internalID: 1100275993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a8394d41950134cb740eeb1d3f1d28
+      internalID: -1267658289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_45
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25c75f6e205775a42ba94ca7b1e6bdbc
+      internalID: 122677353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_46
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddd2b2718f1ccbc4dadc79071481e14b
+      internalID: -866691167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_47
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 789011f7126bd294da1b7c15956bd310
+      internalID: 2007536842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_48
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1038
+        width: 47
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d5256d1306f7c47b84fbb809bb44a4
+      internalID: 1425169376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_49
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1036
+        width: 41
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1873922591e1ab040a9f521f528d27ac
+      internalID: 669361009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_50
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 993
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f116e61bfe046d4f82fb1118609ebac
+      internalID: -1605519551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_51
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1000
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4bfe74bd1ad2040be58c11cf209713
+      internalID: 349726298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_52
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1002
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d7c98a7516af4a4f9ba67536de0ea57
+      internalID: 1499848669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_53
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 992
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 416ed5d45127ff44cb6d43185a81a267
+      internalID: -1088052408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 992
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a7b6ee011280d4ca2c0f5869acd5a8
+      internalID: 1906225250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_55
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 993
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4329e0587150f04f8141d13f2b06946
+      internalID: 75373189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_56
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1000
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4dc7d1fe0f0da4cb1423edb6c9a47e
+      internalID: -1263704372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_57
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1002
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7ca334fe043824d9218118f72994fd
+      internalID: 754498976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_58
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 992
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabff54a9aa824b4d9f9db08463921aa
+      internalID: -2046410691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_59
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 992
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0999e0c63107f45a7e912360e4a39a
+      internalID: 846811076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_60
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 993
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3680a2c1ba0ce7a4bb43e668e17f50d1
+      internalID: -1469364923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_61
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1000
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65032c090022e3943aad693b7527ce35
+      internalID: 668793078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_62
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1002
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b398edd8eec45943979bbe825af3374
+      internalID: 545294461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_63
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 992
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ec400e52593c824e84c96fb55a835bc
+      internalID: -592246827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_64
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 992
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7035b493e0153d4286b23ba183ce280
+      internalID: -1252531604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_65
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 993
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f14ba05642d6a4592d9acdd561b2ea
+      internalID: 1099180989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_66
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 992
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7d147cdc1de404a8c7be437a2be9d7
+      internalID: 1266934372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_67
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 993
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc38b6589fc4f7943987b9ae871506e1
+      internalID: -400029519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_68
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 993
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72151d0755e81304fa445250a8fa1e9c
+      internalID: 625881007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_69
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 993
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52f8081c691dc8499c6d81c5f2ef9b9
+      internalID: -803717392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_70
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 980
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b67d95938973d340a23d099fc816e24
+      internalID: 1317084665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_71
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 977
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae9225c0bbbdbeb44a717be959bf4dfb
+      internalID: -1167534792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_72
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 981
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fbcade8627701744bdff52cc01a5686
+      internalID: -589316253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_73
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 980
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b48eeee43736a489f93f0d238679e4
+      internalID: 169637779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_74
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 977
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d938343df38744daa03a899de194f6
+      internalID: 372973140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_75
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaff911e2a163a6479d8ba384bd6a8bc
+      internalID: 1408399775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_76
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 980
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81236d038b669f74090f1fbab09db405
+      internalID: 604339931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_77
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 977
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2f2737795ae3545ae770e6fb37bf60
+      internalID: -1077448249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_78
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 981
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e42a2b4ae2b73c4abb9e2242bd1019f
+      internalID: -937427734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_79
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 979
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52e9f64b70df5542a18098bc71e0ba2
+      internalID: 2000559991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_80
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 977
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5720ca34cd7c842b8985e26abbb0b9
+      internalID: -471377053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_81
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 982
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b39334fbdeaa0f4592111ad2017ed15
+      internalID: 2107737608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 485c7d9c32fab3c47a5f3a35f4a841f9
+      internalID: 375602259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_83
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 960
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e05b9654ed5740345a9f3c09bc1a8d9c
+      internalID: -9691838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_84
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 960
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5597a251672a1a343ab05ebaaaf6c841
+      internalID: 695641298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_85
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 961
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e35978f0a5f28134eb9409f2883a8b3d
+      internalID: 1256118722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 873
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d69c005376af4438ba868e2d96b1e7
+      internalID: -418892932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_87
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 873
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90536b6cd46becb4cb282677f386469a
+      internalID: -1106324309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_88
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 873
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b864edfdf2eac148a8969304718ff6e
+      internalID: 1820998966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_89
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 873
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9cf9d95bd950a4796501df85383146
+      internalID: 3658544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_90
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 873
+        width: 48
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450946bc7f3b84940a58b9bb6d2a5281
+      internalID: -1508797795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 833
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da608c378d5b0cf4eb639fd5a518bfe4
+      internalID: -478753827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_92
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 833
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 699c082023079634d8a71dd8c332296f
+      internalID: 747078593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_93
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 832
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81b31f5e6f35de439dbebeb16d41458
+      internalID: -1806602381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_94
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4b1bea884acc447973cdc2d3941363
+      internalID: 615353924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_95
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 833
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a802aa7abe45344b8b4e709eea10d5e
+      internalID: 575701070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_96
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 833
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2dc69e9b5dd014bb9e3d272bef89a8
+      internalID: 1577448862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_97
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 832
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e98ec5c86138da4db034881378f825b
+      internalID: 1481297063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_98
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 832
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37e56a6f39118c14ca813d41aba36b44
+      internalID: 529059522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_99
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 833
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d333a5dbe5d23724badbd3662f956ec2
+      internalID: -1854472574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_100
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 833
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b110ed00c1d601449cb850736b274f4
+      internalID: 1522460919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_101
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 832
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 544df13dcd83aa24f9cf0916bd0b04a2
+      internalID: 484385589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_102
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 818
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0a02b14c3e49854bbd7538b76af5c5a
+      internalID: 1524990427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_103
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 818
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ed72de6a0224345ac5e2131ac274dd
+      internalID: 775639059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_104
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 821
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e96cde9cdbdf44845ac4d00844abde2d
+      internalID: 325083350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_105
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 818
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce43b514ffcd54499e5a5be01b9def1
+      internalID: -1353537119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_106
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 818
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d774cfb115fc2949a62a5cee73741ae
+      internalID: -1225104607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_107
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 821
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3538e0ee8c2cb4897f4e908caa4aba
+      internalID: -1076393835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_108
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 818
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54abe737e15d7c840acc117afed8a1a3
+      internalID: -122563464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_109
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 818
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f9a84025f0369489e9dfdcd2743305
+      internalID: 1046765376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_110
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 821
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 472462db63c8a964e9d112433c158d37
+      internalID: -254049689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_111
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 958469b8fd83c7d4095383546c22ce1d
+      internalID: 1648071772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_112
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 800
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fee5f7860acaae4fb7bb62f29075805
+      internalID: 1300450423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_113
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 800
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a31943c94c3404ab38b40854e974c4
+      internalID: 1907768241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 716
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d05f4ea889ed924ab640bd066dcf0aa
+      internalID: -307465965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_115
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 716
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1cf582a36daca14aaae51fd746a6cea
+      internalID: -616591928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_116
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 716
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8012f3c60eb936f4194a01ca0d818b60
+      internalID: 1366711157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_117
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 716
+        width: 45
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e50b2ad450e4c14a99cdffe647f9e78
+      internalID: 1820146388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_118
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 673
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0fa194075d3554a9920ca76a84c454
+      internalID: -1194428011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_119
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 657
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af48f504002ad1d49bb2dbc7c4cd64d5
+      internalID: -368240677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_120
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 673
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a545eded5615be498b42d607774a37b
+      internalID: 1623026289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_121
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 657
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ead2efc4a35f97c4da5a083409054416
+      internalID: -1790539251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_122
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 673
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769037d5b5b50204f994476ad9e95b77
+      internalID: -1715099410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_123
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 657
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f3de015ae741a643bd8cf8915d31e6d
+      internalID: -1220502231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_124
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 673
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693c1e8e18169024ebc064817dd5b84f
+      internalID: -984198242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_125
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 672
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29c24e57b3553b4880b6eff43927903
+      internalID: -79784209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_126
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 659
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51d28c8b70aac84385d3ea054ad6143
+      internalID: -903041846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_127
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 659
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2066ed3fc9ef913438c585f382f3e7f6
+      internalID: 1892192833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_128
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 659
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b1e9ccc12215847a502dcbc934e2ca
+      internalID: -325190562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_129
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 659
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4aca5727052aa4eaf5cd13c68e68ec
+      internalID: 1055170495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_130
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 657
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88bccb5bc821ed4c98f6b8b53b63cb4
+      internalID: 210999549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_131
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 660
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f7d8c5630d9814494b1ee5559d4815
+      internalID: -994889976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e1a7482d08945543a43b7d6f3b2af26
+      internalID: 828562333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_133
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 640
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 976e86c92bf6a3348bc5bb23469e8520
+      internalID: -917500141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_134
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 640
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56150072976531a44992befdcba8c8b1
+      internalID: 776902080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_135
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 640
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d3029240dd1eb43b2d7a54044b7d47
+      internalID: 2039908012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_136
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 640
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb6f8c11a79c3848a892e87f9645fb0
+      internalID: 1011899122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_137
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 640
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1692402a6270a7f4ebad1dd7d38baf0e
+      internalID: 1152282496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_138
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 556
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b495dd13db96824eba5eaa7906c96b6
+      internalID: -6045768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_139
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 556
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84c8031f674687408666c25a10e9c72
+      internalID: -1009707151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_140
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 556
+        width: 46
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf6695d4bdc9ec4a8de8de5f7b2add3
+      internalID: 1955435240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_141
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 556
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7ad56448363c443be7a56338200c6f
+      internalID: -12708065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 306dddd0d668bdd41ba801e9b1bf92e0
+      internalID: -1073682228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_143
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 522
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 786178c613fcd64458de000817e9fce0
+      internalID: 888071498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_144
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 522
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be8ca76dcb0f244983ed2893cca3c12
+      internalID: -1081286568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_145
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 512
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8163eadc5c432f44b88d05f9e5793d84
+      internalID: 1099916276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_146
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f175303dcf60f4996b8ff9e93b0bab
+      internalID: 1606837143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_147
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 513
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d154f1ea3f9933f4ba96f246f97049a3
+      internalID: -25504246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_148
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 512
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dffa6aa204573c46879f6501aac8387
+      internalID: -207071927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_149
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 512
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4626a7cf741e1c34a938d852687ab40d
+      internalID: -1474877617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_150
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 513
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13536fb1b2579034a85dd2d82e4d7f58
+      internalID: -1338292314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_151
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 512
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 290201c6adb659e4a8d2d379dca2d17c
+      internalID: 988106751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_152
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 513
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bbcd3d07459b2c4a8e05686484f2d0f
+      internalID: -614442016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_153
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 500
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f25a7fde8834e12419edf09e03bcdc13
+      internalID: -1350859946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_154
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 497
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1526fbff27e64744819940062785b49
+      internalID: 1909791007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_155
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 500
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ae7f5bcb25cd544f8ebae697bf2b1cc
+      internalID: 1384443131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_156
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 502
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 558a6d558ae8869448a35cc6624613be
+      internalID: 2010785035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_157
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 497
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b461c9706754e14a94a1b63c3609ec7
+      internalID: 1380618660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_158
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 500
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4ed62c98576674abb1ace161b53ba0
+      internalID: 1445302233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_159
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 502
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea8f230b82c516449182070a9f41523
+      internalID: -324295782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_160
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 497
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec578d099bcf6a488845be833c10033
+      internalID: -1180916318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_161
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 500
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94bd72736cfe5e4ebe7419ae5260524
+      internalID: 1350823481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_162
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 396
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb7a5242bb649a4a919aa87e5793fa2
+      internalID: -655222025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_163
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 480
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1064418ed20654c8c786af18ae1d89
+      internalID: -1162880711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_164
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 480
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a69340b2d07a59488aa9fe24adddd81
+      internalID: 1869090909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_165
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 396
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 481c09a6ba6f2f1448d50baa8ae9775e
+      internalID: -1721581949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_166
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 396
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc386d735a52eca47b2e9a9d8e81029d
+      internalID: 900259079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_167
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 396
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03e34115fbb7f1c46abce6acec97acf7
+      internalID: -2098321617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_168
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 396
+        width: 47
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72638098aa0222545a5418833d0285e5
+      internalID: 1723577483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_169
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479eae781d6d9d847bbf166f5561cb4a
+      internalID: -490848101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_170
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 362
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4921712e019d740899b5bca0b6f5bd
+      internalID: 1193899720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_171
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 362
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005ac9f6ee19afa43a6671ee436038cd
+      internalID: 1993160069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_172
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 352
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f62493895c853a4bb78968bcff54053
+      internalID: -1073490197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_173
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 353
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a84e7a40595bd4a9ca1d03b6176bca
+      internalID: -1856093446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_174
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 362
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc73345814f6714581a75d2d57ca746
+      internalID: -482623462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_175
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 362
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f682ab0a83c6847be624c51c0bee6b
+      internalID: -1881279792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_176
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 352
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc10e9fa36df4014c9e06a72824bff6b
+      internalID: 513152356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_177
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 353
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b8ab0dce4c0f34da41faa73298f022
+      internalID: -44710456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_178
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 352
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cb4b48be9a65a47b34f512beec79ed
+      internalID: -306077509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_179
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 352
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e781bd2179bc6654b872fbc5341614ef
+      internalID: 543051005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_180
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 353
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c99c5bb2cce3a1548903bdb4ab484517
+      internalID: -1941872798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_181
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 352
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792140800a87316448358922e4e4e3ea
+      internalID: 1639292737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_182
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 353
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b696bacf0fe1ef84aa960ebfbe2d7c3f
+      internalID: 274085134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_183
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 353
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09a7d37eb952e104f9c4bb5825404b8c
+      internalID: 1708122690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_184
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 340
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8393e1c729264d34e8765be12d2d05a5
+      internalID: -708176114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_185
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 337
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd57e1ac9e552c46bf7e5af7b93bbd0
+      internalID: -743039662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_186
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 340
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02353bf2299f4d4fbaf68b5e5da0f59
+      internalID: -2019249509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_187
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 340
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab78a3311db7d5143bc7d6ddbee80c9e
+      internalID: 1997520143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_188
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 337
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1668cc0e9213bd4f8bbe1ada4deffaf
+      internalID: 1657618704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_189
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 340
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1475973084bef24b859fb8f0abf1f12
+      internalID: -1200249364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_190
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 342
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0cd7dcf7c221fd4f93bb8b325dcf7d6
+      internalID: -1489567449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_191
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 337
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1823e35e3abbab3468cb026979740232
+      internalID: 1681425799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_192
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 340
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7155a2f8a09784481a3c3c313e6b51
+      internalID: -331773940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_193
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 342
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806b7d70b81a96f44b2b0136c58375b2
+      internalID: -1993287989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_194
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 337
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4570e128a91a3514496949f913a75002
+      internalID: -1432996453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_195
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 340
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4520330de5a0fb4f9e88fc7520b9d30
+      internalID: -500416118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_196
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19b43a7b01355041b3a1e76a824b89c
+      internalID: -1672203598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_197
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 320
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660e4fe7592da4b479d0b2742ea681ad
+      internalID: -395453526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_198
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 320
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0018ca39dda2842b18774ffc19c68b
+      internalID: 1216728106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_199
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 320
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e51fb2ab3d6823429bcc1248befd26f
+      internalID: 128545214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_200
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 238
+        width: 31
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c1f7c56da320f49a25eb7a9647bd16
+      internalID: -1666330205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_201
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 238
+        width: 31
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95052a616b14dfe448cccdb3464b8b5d
+      internalID: 823492883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_202
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 238
+        width: 31
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a56e369f76ffb9e468952ae503f35cfe
+      internalID: -637962309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_203
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 193
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f8b79dffb2f4e44a69cb612633d7c0
+      internalID: 1265176426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_204
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 201
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 314d3484c4092824d94ebe94ac73c686
+      internalID: 1213504944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_205
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 202
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d58731229a01a548a4a74c8b39592cd
+      internalID: -1134053409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_206
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 192
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecb3844fa6b2dd48a45f568ac62c9ea
+      internalID: 1786881981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_207
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 193
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83e4652f8be9cd34fb292821764c315d
+      internalID: -1889170636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_208
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 201
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f91733cf9b3ee024b8fb9687644dc9cf
+      internalID: 170739795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_209
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 202
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a23ba23198fdea440845d21fe4ad8bc3
+      internalID: -1320016595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_210
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 192
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7661ded2512eaad4eba8dc5a5b70228f
+      internalID: -1253735171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_211
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 193
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e74bce34216ea46b6117160876a3c4
+      internalID: -1856921454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_212
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 201
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19982e9493398d64cb43c044e57bef74
+      internalID: -642061738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_213
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 202
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7334963538194c489e7e58d675d0e27
+      internalID: -844593310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_214
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 192
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc970945055dc474591131dcd9f7a9f4
+      internalID: 572947751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_215
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 194
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2229f95f2a61cb245aa2d87961e6fa1f
+      internalID: -2125397905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_216
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 194
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376440ae29c8d2e46a9a59f8a8befa05
+      internalID: -2026112015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_217
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 194
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1931794e764b604aabdb887969ba022
+      internalID: 567519735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_218
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 180
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed31a28dc07846b4ebef790a4c4776be
+      internalID: 1778262152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_219
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 177
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7680446f7b75647973da8fbfc343e3
+      internalID: -1539840914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_220
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 181
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77bf366d90f452458e27316a81c3694
+      internalID: -1688903432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_221
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 180
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd83adab9378d946b94a63e6b0ca63a
+      internalID: 1446305273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_222
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 177
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f8648740fed71489298f06df628829
+      internalID: 1431389018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_223
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 181
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cfc997a00e264f46ac230fd516e31df
+      internalID: -255514821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_224
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 180
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61eb48f9ea1bae6429c4f269d2fbf87d
+      internalID: -1096416297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_225
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 177
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224c752fa1bad92478915db94bfcd29d
+      internalID: -1600086193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_226
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 181
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b70de9484834d46bc9be4eda84e278
+      internalID: 1930542292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_227
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09e583880a3e47346b83971d128881a2
+      internalID: 538659311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_228
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 160
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f29b4e70b17e26441a87ffc8b8542027
+      internalID: 1101697006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_229
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 76
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a081eff51ea944e95e95ace96fb0f2
+      internalID: 1374063432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_230
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 77
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0b36f702b0a0845b5390914daf55cb
+      internalID: -1533371556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_231
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 77
+        width: 44
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbe8dc33d6000340a0bc1df38d540b8
+      internalID: -15122465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_232
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 78
+        width: 44
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2bba0548aa01054a983dd717c04e122
+      internalID: -1418861620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_233
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 76
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c3d1500bd843e4ba26a2332529dd23
+      internalID: -134646702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_234
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 76
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5131d5df44605384c8315884ee17e6a2
+      internalID: -1692169385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_235
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e6e02340690e7642906574267bb7d17
+      internalID: 1917417756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_236
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 44
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71b3fdb5390326f42aa715037423fcd0
+      internalID: -1442112139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_237
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 42
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c4e0d2df84eae48a391c9ee3aee7e0
+      internalID: -340883730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_238
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 32
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0507c1d0573ccd4ba01fca3176e67a7
+      internalID: -1784151203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_239
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663ca9b21d9aea24fb4c148ccefb180d
+      internalID: 94624944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_240
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 44
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a55eb258977ba429c9bf06e515345a
+      internalID: 469579637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_241
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 42
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb3cd1d196aa7947b35586be24f5fe0
+      internalID: -1058598496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_242
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 32
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e16b13401e426249ab5419339b3cde4
+      internalID: 1548042199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_243
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 33
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1859f0c11c360834b80b482239bf8f0c
+      internalID: -1145952008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_244
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 44
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af31e296adc893e4b8735db9d24fd26b
+      internalID: 1473987146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_245
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 42
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b317de328cf79341a4fb081b241f116
+      internalID: -753989029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_246
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 32
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3bccc6ff7272e46b6774b9a03467cf
+      internalID: 1925068380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_247
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 32
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b95debf9dca6841b6d43b071374615
+      internalID: 175398910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_248
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 33
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a8473fc8f3a75409f5e1680ddead95
+      internalID: 769368102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_249
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 42
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fa072e5aef7f1840ac45315d74c98b9
+      internalID: 1318657210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_250
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 17
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8523322718cde7b4e888e6d83987fe5a
+      internalID: -1928019524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_251
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 33
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9a7b0a845b3bf4897e6e2e4b3ca166
+      internalID: -698623929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_252
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 33
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62c3040626278540b11db15e7a7c844
+      internalID: 1286739779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_253
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 33
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d923dc36c43b6ba4abc1e06b4ae5641d
+      internalID: -1998207701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_254
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 282e2b01e4fceb046beb0a37c336aabd
+      internalID: -874929674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_255
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6afb1c789aaa734ab42d8726d6ceca4
+      internalID: -680019413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_256
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 17
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c8c88f09d73894f87c44169b7d89a8
+      internalID: 1831504886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_257
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 21
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6470eb19722144593efc3eb737de39
+      internalID: 290181061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_258
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2da31d02971ffd42bc6289229589325
+      internalID: 85507921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_259
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 17
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58419d72f7643d2458a47056fd75b50f
+      internalID: -121469672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_260
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 21
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6c9e6956036344891359280e4ecc80
+      internalID: 835753450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_261
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 18
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2c557b6b49e8048bc4e69b8cc4a5b4
+      internalID: 1168973226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_262
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 17
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ba24b8d5fc552e47aee4eec176ca58f
+      internalID: -735655556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_263
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 21
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc802ab035451fa498df3ed9bb3c8e8d
+      internalID: -1619577090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_264
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 20
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8638e6ce139924f827c8cdaab33355
+      internalID: 789232766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_265
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70e460317835f6b42ae29a7bee1d09fc
+      internalID: -1336486568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_266
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876877867db90064dbae6f305d46ae2a
+      internalID: -928697229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_267
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a5c41d5693d9d45a0a74bf17754652
+      internalID: -665935348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_268
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb0072fc81f83545b5857a02ae784b6
+      internalID: -548836129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_269
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 1
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c653d74906c0f44da837b2124cff4f8
+      internalID: -1610161882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Stardew Valley - Environment - Trees_270
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 0
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3961afbf3d9534997d01a48640373c
+      internalID: -163372511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: b81a279ef0934ce45a3a3e9b06d11143
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Arbol Verde: 887399753
+      PC _ Computer - Stardew Valley - Environment - Trees_1: -1096499792
+      PC _ Computer - Stardew Valley - Environment - Trees_10: -978383895
+      PC _ Computer - Stardew Valley - Environment - Trees_100: 1522460919
+      PC _ Computer - Stardew Valley - Environment - Trees_101: 484385589
+      PC _ Computer - Stardew Valley - Environment - Trees_102: 1524990427
+      PC _ Computer - Stardew Valley - Environment - Trees_103: 775639059
+      PC _ Computer - Stardew Valley - Environment - Trees_104: 325083350
+      PC _ Computer - Stardew Valley - Environment - Trees_105: -1353537119
+      PC _ Computer - Stardew Valley - Environment - Trees_106: -1225104607
+      PC _ Computer - Stardew Valley - Environment - Trees_107: -1076393835
+      PC _ Computer - Stardew Valley - Environment - Trees_108: -122563464
+      PC _ Computer - Stardew Valley - Environment - Trees_109: 1046765376
+      PC _ Computer - Stardew Valley - Environment - Trees_11: 1155070935
+      PC _ Computer - Stardew Valley - Environment - Trees_110: -254049689
+      PC _ Computer - Stardew Valley - Environment - Trees_111: 1648071772
+      PC _ Computer - Stardew Valley - Environment - Trees_112: 1300450423
+      PC _ Computer - Stardew Valley - Environment - Trees_113: 1907768241
+      PC _ Computer - Stardew Valley - Environment - Trees_114: -307465965
+      PC _ Computer - Stardew Valley - Environment - Trees_115: -616591928
+      PC _ Computer - Stardew Valley - Environment - Trees_116: 1366711157
+      PC _ Computer - Stardew Valley - Environment - Trees_117: 1820146388
+      PC _ Computer - Stardew Valley - Environment - Trees_118: -1194428011
+      PC _ Computer - Stardew Valley - Environment - Trees_119: -368240677
+      PC _ Computer - Stardew Valley - Environment - Trees_12: 1477991599
+      PC _ Computer - Stardew Valley - Environment - Trees_120: 1623026289
+      PC _ Computer - Stardew Valley - Environment - Trees_121: -1790539251
+      PC _ Computer - Stardew Valley - Environment - Trees_122: -1715099410
+      PC _ Computer - Stardew Valley - Environment - Trees_123: -1220502231
+      PC _ Computer - Stardew Valley - Environment - Trees_124: -984198242
+      PC _ Computer - Stardew Valley - Environment - Trees_125: -79784209
+      PC _ Computer - Stardew Valley - Environment - Trees_126: -903041846
+      PC _ Computer - Stardew Valley - Environment - Trees_127: 1892192833
+      PC _ Computer - Stardew Valley - Environment - Trees_128: -325190562
+      PC _ Computer - Stardew Valley - Environment - Trees_129: 1055170495
+      PC _ Computer - Stardew Valley - Environment - Trees_13: -1811133159
+      PC _ Computer - Stardew Valley - Environment - Trees_130: 210999549
+      PC _ Computer - Stardew Valley - Environment - Trees_131: -994889976
+      PC _ Computer - Stardew Valley - Environment - Trees_132: 828562333
+      PC _ Computer - Stardew Valley - Environment - Trees_133: -917500141
+      PC _ Computer - Stardew Valley - Environment - Trees_134: 776902080
+      PC _ Computer - Stardew Valley - Environment - Trees_135: 2039908012
+      PC _ Computer - Stardew Valley - Environment - Trees_136: 1011899122
+      PC _ Computer - Stardew Valley - Environment - Trees_137: 1152282496
+      PC _ Computer - Stardew Valley - Environment - Trees_138: -6045768
+      PC _ Computer - Stardew Valley - Environment - Trees_139: -1009707151
+      PC _ Computer - Stardew Valley - Environment - Trees_14: -1350350028
+      PC _ Computer - Stardew Valley - Environment - Trees_140: 1955435240
+      PC _ Computer - Stardew Valley - Environment - Trees_141: -12708065
+      PC _ Computer - Stardew Valley - Environment - Trees_142: -1073682228
+      PC _ Computer - Stardew Valley - Environment - Trees_143: 888071498
+      PC _ Computer - Stardew Valley - Environment - Trees_144: -1081286568
+      PC _ Computer - Stardew Valley - Environment - Trees_145: 1099916276
+      PC _ Computer - Stardew Valley - Environment - Trees_146: 1606837143
+      PC _ Computer - Stardew Valley - Environment - Trees_147: -25504246
+      PC _ Computer - Stardew Valley - Environment - Trees_148: -207071927
+      PC _ Computer - Stardew Valley - Environment - Trees_149: -1474877617
+      PC _ Computer - Stardew Valley - Environment - Trees_15: -295466459
+      PC _ Computer - Stardew Valley - Environment - Trees_150: -1338292314
+      PC _ Computer - Stardew Valley - Environment - Trees_151: 988106751
+      PC _ Computer - Stardew Valley - Environment - Trees_152: -614442016
+      PC _ Computer - Stardew Valley - Environment - Trees_153: -1350859946
+      PC _ Computer - Stardew Valley - Environment - Trees_154: 1909791007
+      PC _ Computer - Stardew Valley - Environment - Trees_155: 1384443131
+      PC _ Computer - Stardew Valley - Environment - Trees_156: 2010785035
+      PC _ Computer - Stardew Valley - Environment - Trees_157: 1380618660
+      PC _ Computer - Stardew Valley - Environment - Trees_158: 1445302233
+      PC _ Computer - Stardew Valley - Environment - Trees_159: -324295782
+      PC _ Computer - Stardew Valley - Environment - Trees_16: -986185764
+      PC _ Computer - Stardew Valley - Environment - Trees_160: -1180916318
+      PC _ Computer - Stardew Valley - Environment - Trees_161: 1350823481
+      PC _ Computer - Stardew Valley - Environment - Trees_162: -655222025
+      PC _ Computer - Stardew Valley - Environment - Trees_163: -1162880711
+      PC _ Computer - Stardew Valley - Environment - Trees_164: 1869090909
+      PC _ Computer - Stardew Valley - Environment - Trees_165: -1721581949
+      PC _ Computer - Stardew Valley - Environment - Trees_166: 900259079
+      PC _ Computer - Stardew Valley - Environment - Trees_167: -2098321617
+      PC _ Computer - Stardew Valley - Environment - Trees_168: 1723577483
+      PC _ Computer - Stardew Valley - Environment - Trees_169: -490848101
+      PC _ Computer - Stardew Valley - Environment - Trees_17: -95271741
+      PC _ Computer - Stardew Valley - Environment - Trees_170: 1193899720
+      PC _ Computer - Stardew Valley - Environment - Trees_171: 1993160069
+      PC _ Computer - Stardew Valley - Environment - Trees_172: -1073490197
+      PC _ Computer - Stardew Valley - Environment - Trees_173: -1856093446
+      PC _ Computer - Stardew Valley - Environment - Trees_174: -482623462
+      PC _ Computer - Stardew Valley - Environment - Trees_175: -1881279792
+      PC _ Computer - Stardew Valley - Environment - Trees_176: 513152356
+      PC _ Computer - Stardew Valley - Environment - Trees_177: -44710456
+      PC _ Computer - Stardew Valley - Environment - Trees_178: -306077509
+      PC _ Computer - Stardew Valley - Environment - Trees_179: 543051005
+      PC _ Computer - Stardew Valley - Environment - Trees_18: 570943096
+      PC _ Computer - Stardew Valley - Environment - Trees_180: -1941872798
+      PC _ Computer - Stardew Valley - Environment - Trees_181: 1639292737
+      PC _ Computer - Stardew Valley - Environment - Trees_182: 274085134
+      PC _ Computer - Stardew Valley - Environment - Trees_183: 1708122690
+      PC _ Computer - Stardew Valley - Environment - Trees_184: -708176114
+      PC _ Computer - Stardew Valley - Environment - Trees_185: -743039662
+      PC _ Computer - Stardew Valley - Environment - Trees_186: -2019249509
+      PC _ Computer - Stardew Valley - Environment - Trees_187: 1997520143
+      PC _ Computer - Stardew Valley - Environment - Trees_188: 1657618704
+      PC _ Computer - Stardew Valley - Environment - Trees_189: -1200249364
+      PC _ Computer - Stardew Valley - Environment - Trees_19: -1006016224
+      PC _ Computer - Stardew Valley - Environment - Trees_190: -1489567449
+      PC _ Computer - Stardew Valley - Environment - Trees_191: 1681425799
+      PC _ Computer - Stardew Valley - Environment - Trees_192: -331773940
+      PC _ Computer - Stardew Valley - Environment - Trees_193: -1993287989
+      PC _ Computer - Stardew Valley - Environment - Trees_194: -1432996453
+      PC _ Computer - Stardew Valley - Environment - Trees_195: -500416118
+      PC _ Computer - Stardew Valley - Environment - Trees_196: -1672203598
+      PC _ Computer - Stardew Valley - Environment - Trees_197: -395453526
+      PC _ Computer - Stardew Valley - Environment - Trees_198: 1216728106
+      PC _ Computer - Stardew Valley - Environment - Trees_199: 128545214
+      PC _ Computer - Stardew Valley - Environment - Trees_2: -1124317360
+      PC _ Computer - Stardew Valley - Environment - Trees_20: 717600397
+      PC _ Computer - Stardew Valley - Environment - Trees_200: -1666330205
+      PC _ Computer - Stardew Valley - Environment - Trees_201: 823492883
+      PC _ Computer - Stardew Valley - Environment - Trees_202: -637962309
+      PC _ Computer - Stardew Valley - Environment - Trees_203: 1265176426
+      PC _ Computer - Stardew Valley - Environment - Trees_204: 1213504944
+      PC _ Computer - Stardew Valley - Environment - Trees_205: -1134053409
+      PC _ Computer - Stardew Valley - Environment - Trees_206: 1786881981
+      PC _ Computer - Stardew Valley - Environment - Trees_207: -1889170636
+      PC _ Computer - Stardew Valley - Environment - Trees_208: 170739795
+      PC _ Computer - Stardew Valley - Environment - Trees_209: -1320016595
+      PC _ Computer - Stardew Valley - Environment - Trees_21: -959101481
+      PC _ Computer - Stardew Valley - Environment - Trees_210: -1253735171
+      PC _ Computer - Stardew Valley - Environment - Trees_211: -1856921454
+      PC _ Computer - Stardew Valley - Environment - Trees_212: -642061738
+      PC _ Computer - Stardew Valley - Environment - Trees_213: -844593310
+      PC _ Computer - Stardew Valley - Environment - Trees_214: 572947751
+      PC _ Computer - Stardew Valley - Environment - Trees_215: -2125397905
+      PC _ Computer - Stardew Valley - Environment - Trees_216: -2026112015
+      PC _ Computer - Stardew Valley - Environment - Trees_217: 567519735
+      PC _ Computer - Stardew Valley - Environment - Trees_218: 1778262152
+      PC _ Computer - Stardew Valley - Environment - Trees_219: -1539840914
+      PC _ Computer - Stardew Valley - Environment - Trees_22: 1719422799
+      PC _ Computer - Stardew Valley - Environment - Trees_220: -1688903432
+      PC _ Computer - Stardew Valley - Environment - Trees_221: 1446305273
+      PC _ Computer - Stardew Valley - Environment - Trees_222: 1431389018
+      PC _ Computer - Stardew Valley - Environment - Trees_223: -255514821
+      PC _ Computer - Stardew Valley - Environment - Trees_224: -1096416297
+      PC _ Computer - Stardew Valley - Environment - Trees_225: -1600086193
+      PC _ Computer - Stardew Valley - Environment - Trees_226: 1930542292
+      PC _ Computer - Stardew Valley - Environment - Trees_227: 538659311
+      PC _ Computer - Stardew Valley - Environment - Trees_228: 1101697006
+      PC _ Computer - Stardew Valley - Environment - Trees_229: 1374063432
+      PC _ Computer - Stardew Valley - Environment - Trees_23: -1599535307
+      PC _ Computer - Stardew Valley - Environment - Trees_230: -1533371556
+      PC _ Computer - Stardew Valley - Environment - Trees_231: -15122465
+      PC _ Computer - Stardew Valley - Environment - Trees_232: -1418861620
+      PC _ Computer - Stardew Valley - Environment - Trees_233: -134646702
+      PC _ Computer - Stardew Valley - Environment - Trees_234: -1692169385
+      PC _ Computer - Stardew Valley - Environment - Trees_235: 1917417756
+      PC _ Computer - Stardew Valley - Environment - Trees_236: -1442112139
+      PC _ Computer - Stardew Valley - Environment - Trees_237: -340883730
+      PC _ Computer - Stardew Valley - Environment - Trees_238: -1784151203
+      PC _ Computer - Stardew Valley - Environment - Trees_239: 94624944
+      PC _ Computer - Stardew Valley - Environment - Trees_24: 1848397613
+      PC _ Computer - Stardew Valley - Environment - Trees_240: 469579637
+      PC _ Computer - Stardew Valley - Environment - Trees_241: -1058598496
+      PC _ Computer - Stardew Valley - Environment - Trees_242: 1548042199
+      PC _ Computer - Stardew Valley - Environment - Trees_243: -1145952008
+      PC _ Computer - Stardew Valley - Environment - Trees_244: 1473987146
+      PC _ Computer - Stardew Valley - Environment - Trees_245: -753989029
+      PC _ Computer - Stardew Valley - Environment - Trees_246: 1925068380
+      PC _ Computer - Stardew Valley - Environment - Trees_247: 175398910
+      PC _ Computer - Stardew Valley - Environment - Trees_248: 769368102
+      PC _ Computer - Stardew Valley - Environment - Trees_249: 1318657210
+      PC _ Computer - Stardew Valley - Environment - Trees_25: 325407478
+      PC _ Computer - Stardew Valley - Environment - Trees_250: -1928019524
+      PC _ Computer - Stardew Valley - Environment - Trees_251: -698623929
+      PC _ Computer - Stardew Valley - Environment - Trees_252: 1286739779
+      PC _ Computer - Stardew Valley - Environment - Trees_253: -1998207701
+      PC _ Computer - Stardew Valley - Environment - Trees_254: -874929674
+      PC _ Computer - Stardew Valley - Environment - Trees_255: -680019413
+      PC _ Computer - Stardew Valley - Environment - Trees_256: 1831504886
+      PC _ Computer - Stardew Valley - Environment - Trees_257: 290181061
+      PC _ Computer - Stardew Valley - Environment - Trees_258: 85507921
+      PC _ Computer - Stardew Valley - Environment - Trees_259: -121469672
+      PC _ Computer - Stardew Valley - Environment - Trees_26: 1818017286
+      PC _ Computer - Stardew Valley - Environment - Trees_260: 835753450
+      PC _ Computer - Stardew Valley - Environment - Trees_261: 1168973226
+      PC _ Computer - Stardew Valley - Environment - Trees_262: -735655556
+      PC _ Computer - Stardew Valley - Environment - Trees_263: -1619577090
+      PC _ Computer - Stardew Valley - Environment - Trees_264: 789232766
+      PC _ Computer - Stardew Valley - Environment - Trees_265: -1336486568
+      PC _ Computer - Stardew Valley - Environment - Trees_266: -928697229
+      PC _ Computer - Stardew Valley - Environment - Trees_267: -665935348
+      PC _ Computer - Stardew Valley - Environment - Trees_268: -548836129
+      PC _ Computer - Stardew Valley - Environment - Trees_269: -1610161882
+      PC _ Computer - Stardew Valley - Environment - Trees_27: -382514802
+      PC _ Computer - Stardew Valley - Environment - Trees_270: -163372511
+      PC _ Computer - Stardew Valley - Environment - Trees_28: -83424846
+      PC _ Computer - Stardew Valley - Environment - Trees_29: 2026523125
+      PC _ Computer - Stardew Valley - Environment - Trees_3: -359065149
+      PC _ Computer - Stardew Valley - Environment - Trees_30: -1704461700
+      PC _ Computer - Stardew Valley - Environment - Trees_31: 2041099799
+      PC _ Computer - Stardew Valley - Environment - Trees_32: 1178872830
+      PC _ Computer - Stardew Valley - Environment - Trees_33: 146973093
+      PC _ Computer - Stardew Valley - Environment - Trees_34: -1004713801
+      PC _ Computer - Stardew Valley - Environment - Trees_35: -593258741
+      PC _ Computer - Stardew Valley - Environment - Trees_36: 1899359770
+      PC _ Computer - Stardew Valley - Environment - Trees_37: 9780661
+      PC _ Computer - Stardew Valley - Environment - Trees_38: 2037796899
+      PC _ Computer - Stardew Valley - Environment - Trees_39: 1935005441
+      PC _ Computer - Stardew Valley - Environment - Trees_4: -981594313
+      PC _ Computer - Stardew Valley - Environment - Trees_40: 945900601
+      PC _ Computer - Stardew Valley - Environment - Trees_41: -1227646668
+      PC _ Computer - Stardew Valley - Environment - Trees_42: -578188325
+      PC _ Computer - Stardew Valley - Environment - Trees_43: 1100275993
+      PC _ Computer - Stardew Valley - Environment - Trees_44: -1267658289
+      PC _ Computer - Stardew Valley - Environment - Trees_45: 122677353
+      PC _ Computer - Stardew Valley - Environment - Trees_46: -866691167
+      PC _ Computer - Stardew Valley - Environment - Trees_47: 2007536842
+      PC _ Computer - Stardew Valley - Environment - Trees_48: 1425169376
+      PC _ Computer - Stardew Valley - Environment - Trees_49: 669361009
+      PC _ Computer - Stardew Valley - Environment - Trees_5: 1553022487
+      PC _ Computer - Stardew Valley - Environment - Trees_50: -1605519551
+      PC _ Computer - Stardew Valley - Environment - Trees_51: 349726298
+      PC _ Computer - Stardew Valley - Environment - Trees_52: 1499848669
+      PC _ Computer - Stardew Valley - Environment - Trees_53: -1088052408
+      PC _ Computer - Stardew Valley - Environment - Trees_54: 1906225250
+      PC _ Computer - Stardew Valley - Environment - Trees_55: 75373189
+      PC _ Computer - Stardew Valley - Environment - Trees_56: -1263704372
+      PC _ Computer - Stardew Valley - Environment - Trees_57: 754498976
+      PC _ Computer - Stardew Valley - Environment - Trees_58: -2046410691
+      PC _ Computer - Stardew Valley - Environment - Trees_59: 846811076
+      PC _ Computer - Stardew Valley - Environment - Trees_6: -1709748580
+      PC _ Computer - Stardew Valley - Environment - Trees_60: -1469364923
+      PC _ Computer - Stardew Valley - Environment - Trees_61: 668793078
+      PC _ Computer - Stardew Valley - Environment - Trees_62: 545294461
+      PC _ Computer - Stardew Valley - Environment - Trees_63: -592246827
+      PC _ Computer - Stardew Valley - Environment - Trees_64: -1252531604
+      PC _ Computer - Stardew Valley - Environment - Trees_65: 1099180989
+      PC _ Computer - Stardew Valley - Environment - Trees_66: 1266934372
+      PC _ Computer - Stardew Valley - Environment - Trees_67: -400029519
+      PC _ Computer - Stardew Valley - Environment - Trees_68: 625881007
+      PC _ Computer - Stardew Valley - Environment - Trees_69: -803717392
+      PC _ Computer - Stardew Valley - Environment - Trees_7: -1594308960
+      PC _ Computer - Stardew Valley - Environment - Trees_70: 1317084665
+      PC _ Computer - Stardew Valley - Environment - Trees_71: -1167534792
+      PC _ Computer - Stardew Valley - Environment - Trees_72: -589316253
+      PC _ Computer - Stardew Valley - Environment - Trees_73: 169637779
+      PC _ Computer - Stardew Valley - Environment - Trees_74: 372973140
+      PC _ Computer - Stardew Valley - Environment - Trees_75: 1408399775
+      PC _ Computer - Stardew Valley - Environment - Trees_76: 604339931
+      PC _ Computer - Stardew Valley - Environment - Trees_77: -1077448249
+      PC _ Computer - Stardew Valley - Environment - Trees_78: -937427734
+      PC _ Computer - Stardew Valley - Environment - Trees_79: 2000559991
+      PC _ Computer - Stardew Valley - Environment - Trees_8: 6590656
+      PC _ Computer - Stardew Valley - Environment - Trees_80: -471377053
+      PC _ Computer - Stardew Valley - Environment - Trees_81: 2107737608
+      PC _ Computer - Stardew Valley - Environment - Trees_82: 375602259
+      PC _ Computer - Stardew Valley - Environment - Trees_83: -9691838
+      PC _ Computer - Stardew Valley - Environment - Trees_84: 695641298
+      PC _ Computer - Stardew Valley - Environment - Trees_85: 1256118722
+      PC _ Computer - Stardew Valley - Environment - Trees_86: -418892932
+      PC _ Computer - Stardew Valley - Environment - Trees_87: -1106324309
+      PC _ Computer - Stardew Valley - Environment - Trees_88: 1820998966
+      PC _ Computer - Stardew Valley - Environment - Trees_89: 3658544
+      PC _ Computer - Stardew Valley - Environment - Trees_9: 587992079
+      PC _ Computer - Stardew Valley - Environment - Trees_90: -1508797795
+      PC _ Computer - Stardew Valley - Environment - Trees_91: -478753827
+      PC _ Computer - Stardew Valley - Environment - Trees_92: 747078593
+      PC _ Computer - Stardew Valley - Environment - Trees_93: -1806602381
+      PC _ Computer - Stardew Valley - Environment - Trees_94: 615353924
+      PC _ Computer - Stardew Valley - Environment - Trees_95: 575701070
+      PC _ Computer - Stardew Valley - Environment - Trees_96: 1577448862
+      PC _ Computer - Stardew Valley - Environment - Trees_97: 1481297063
+      PC _ Computer - Stardew Valley - Environment - Trees_98: 529059522
+      PC _ Computer - Stardew Valley - Environment - Trees_99: -1854472574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
